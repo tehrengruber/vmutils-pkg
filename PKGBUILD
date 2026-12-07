@@ -13,7 +13,7 @@
 # specific (remote write target, scrape config), so none is shipped here.
 
 pkgname=vmutils
-pkgver=1.157.0
+pkgver=1.158.0
 pkgrel=1
 pkgdesc="VictoriaMetrics utilities: vmagent, vmalert, vmauth, vmbackup, vmctl"
 arch=('x86_64' 'aarch64')
@@ -25,8 +25,8 @@ conflicts=('vmutils-bin' 'victoriametrics-agent')
 _url="https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v${pkgver}"
 source_x86_64=("vmutils-${pkgver}-amd64.tar.gz::${_url}/vmutils-linux-amd64-v${pkgver}.tar.gz")
 source_aarch64=("vmutils-${pkgver}-arm64.tar.gz::${_url}/vmutils-linux-arm64-v${pkgver}.tar.gz")
-sha256sums_x86_64=('f797ecaa5045a8f8095a813a3b3e2ef697e4086affcc174547cf559768044862')
-sha256sums_aarch64=('7043d79387fef738c687d811553c4eb3bd3251e52b912141855265de2dcd27d8')
+sha256sums_x86_64=('1da7a2f0011b1ef80dce5b5fd58e5b1d9f864088802785ba63b7d92f950b5334')
+sha256sums_aarch64=('f7f397cc13a1e7da64acf979ee78efd446d87ecc9a3988451317c3481c590b72')
 
 package() {
   # Upstream ships every binary with a -prod suffix.
